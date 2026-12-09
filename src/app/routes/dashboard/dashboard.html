@@ -1,9 +1,10 @@
 @if (isShowAlert) {
   <mtx-alert type="info" dismissible (closed)="onAlertDismiss()">
-    🎉 Introducing
+    👋 Meet
+    <a href="https://acrodata.cloud/" target="_blank">Acrodata</a>
+    <span class="m-x-8">|</span>
     <a [href]="introducingItem.link" target="_blank">{{ introducingItem.name }}</a>
     - {{ introducingItem.description }}
-    <a [href]="introducingItem.link" target="_blank">Learn more!</a>
   </mtx-alert>
 }
 

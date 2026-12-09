@@ -52,7 +52,7 @@ export class Dashboard implements OnInit, AfterViewInit, OnDestroy {
 
   introducingItems = [
     {
-      name: 'Acrodata GUI',
+      name: 'GUI',
       description: 'A JSON powered GUI for configurable panels.',
       link: 'https://github.com/acrodata/gui',
     },
