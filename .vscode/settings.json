@@ -17,6 +17,7 @@
     "source.fixAll.eslint": "explicit",
     "source.fixAll.stylelint": "explicit"
   },
-  "ngx-translate.lookup.resourcesType": "json",
-  "ngx-translate.lookup.resourcesPath": "public/i18n/zh-CN.json",
+  "i18n-ally.localesPaths": ["public/i18n"],
+  "i18n-ally.displayLanguage": "en-US",
+  "i18n-ally.enabledFrameworks": ["ngx-translate"]
 }

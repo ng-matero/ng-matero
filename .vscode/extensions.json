@@ -5,13 +5,12 @@
   // List of extensions which should be recommended for users of this workspace.
   "recommendations": [
     "angular.ng-template",
-    "cyrilletuzi.angular-schematics",
-    "apk27.ngx-translate-lookup",
     "esbenp.prettier-vscode",
     "stylelint.vscode-stylelint",
     "syler.sass-indented",
     "editorconfig.editorconfig",
     "box-of-hats.quick-material-icons",
-    "mrmlnc.vscode-scss"
+    "mrmlnc.vscode-scss",
+    "lokalise.i18n-ally"
   ]
 }
